@@ -16,10 +16,10 @@ on the project decisions and interpretation.
 
 ## Projects
 
-| Project                                                       | PyPI                                             | Purpose                                                                                                                     |
-| ------------------------------------------------------------- | ------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------- |
+| Project                                                         | PyPI                                               | Purpose                                                                                                                |
+| --------------------------------------------------------------- | -------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
 | [eda-vizkit](https://github.com/analytics-toolworks/eda-vizkit) | [eda-vizkit](https://pypi.org/project/eda-vizkit/) | Reusable visualizations for inspecting distributions, relationships, and data quality during exploratory data analysis |
-| [ml-vizkit](https://github.com/analytics-toolworks/ml-vizkit) | [ml-vizkit](https://pypi.org/project/ml-vizkit/) | Reusable visualizations for inspecting, comparing, and explaining trained machine-learning models and experiments |
+| [ml-vizkit](https://github.com/analytics-toolworks/ml-vizkit)   | [ml-vizkit](https://pypi.org/project/ml-vizkit/)   | Reusable visualizations for inspecting, comparing, and explaining trained machine-learning models and experiments      |
 
 ## Purpose
 
