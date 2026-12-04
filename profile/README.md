@@ -7,19 +7,21 @@ width="110">
 
 > Small, reusable, open-source tools for analytical work.
 
-**analytics-toolworks** develops focused Python tools that help analysts inspect,
-visualize, document, and understand analytical work without replacing the
-libraries that perform the underlying computation.
+**analytics-toolworks** develops focused Python tools that help professionals
+inspect, visualize, document, and understand analytical and technical work
+without replacing the libraries that perform the underlying computation.
 
 The tools automate common mechanics to allow analysts to focus
 on the project decisions and interpretation.
 
 ## Projects
 
-| Project                                                         | PyPI                                               | Purpose                                                                                                                |
-| --------------------------------------------------------------- | -------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| [eda-vizkit](https://github.com/analytics-toolworks/eda-vizkit) | [eda-vizkit](https://pypi.org/project/eda-vizkit/) | Reusable visualizations for inspecting distributions, relationships, and data quality during exploratory data analysis |
-| [ml-vizkit](https://github.com/analytics-toolworks/ml-vizkit)   | [ml-vizkit](https://pypi.org/project/ml-vizkit/)   | Reusable visualizations for inspecting, comparing, and explaining trained machine-learning models and experiments      |
+| Project                                                                 | PyPI                                                       | Purpose                                                                                                                |
+| ----------------------------------------------------------------------- | ---------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| [pqc-org-triage](https://github.com/analytics-toolworks/pqc-org-triage) | [pqc-org-triage](https://pypi.org/project/pqc-org-triage/) | Parallel GitHub repository triage to support post-quantum cryptography (PQC) migration review                          |
+| [privacy-logger](https://github.com/analytics-toolworks/privacy-logger) | [privacy-logger](https://pypi.org/project/privacy-logger/) | Zero-dependency Python library for privacy-aware logging, path reporting, and environment diagnostics                  |
+| [eda-vizkit](https://github.com/analytics-toolworks/eda-vizkit)         | [eda-vizkit](https://pypi.org/project/eda-vizkit/)         | Reusable visualizations for inspecting distributions, relationships, and data quality during exploratory data analysis |
+| [ml-vizkit](https://github.com/analytics-toolworks/ml-vizkit)           | [ml-vizkit](https://pypi.org/project/ml-vizkit/)           | Reusable visualizations for inspecting, comparing, and explaining trained machine-learning models and experiments      |
 
 ## Purpose
 
@@ -30,6 +32,8 @@ on the project decisions and interpretation.
 - comparing completed experiments
 - presenting useful analytical evidence
 - preserving privacy in logs and reports
+- assessing repositories for cryptographic migration planning
+- identifying and organizing evidence for technical review
 - reducing repetitive plotting and reporting code
 - presenting results in consistent, inspectable forms
 
@@ -64,6 +68,7 @@ These tools do NOT decide:
 - which model to choose
 - which experimental design is appropriate
 - what conclusions the evidence supports
+- whether a system is secure or ready for post-quantum cryptography
 
 ## Principles
 
