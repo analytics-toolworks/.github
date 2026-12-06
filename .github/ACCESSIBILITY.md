@@ -1,6 +1,6 @@
 # Accessibility
 
-Analytics Toolworks is committed to making open-source software,
+We are committed to making open-source software,
 documentation, and learning resources accessible and inclusive.
 
 Projects should:
